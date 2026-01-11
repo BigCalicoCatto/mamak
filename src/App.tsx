@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const MakanApaHariNi = () => {
   const [selectedItem, setSelectedItem] = useState<string | null>(null);
@@ -39,6 +40,7 @@ const MakanApaHariNi = () => {
 
   return (
     <div style={{minHeight:'100vh',background:'linear-gradient(135deg, #fff5eb 0%, #ffffff 50%, #fffbf0 100%)',fontFamily:'system-ui,-apple-system,sans-serif'}}>
+      <SpeedInsights />
       
       <button onClick={()=>setMenuOpen(!menuOpen)} style={{position:'fixed',top:24,right:24,zIndex:50,width:56,height:56,background:'#fff',borderRadius:'50%',boxShadow:'0 10px 25px rgba(0,0,0,0.1)',border:'none',cursor:'pointer',display:'flex',alignItems:'center',justifyContent:'center',transition:'all 0.3s'}}>
         <div style={{display:'flex',flexDirection:'column',gap:6}}>
