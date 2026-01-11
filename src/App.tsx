@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 const MakanApaHariNi = () => {
   const [selectedItem, setSelectedItem] = useState<string | null>(null);
@@ -105,6 +106,8 @@ const MakanApaHariNi = () => {
           <a href="#contact" style={{color:'#9ca3af',textDecoration:'none'}}>Contact</a>
         </div>
       </footer>
+
+      <Analytics />
     </div>
   );
 };
